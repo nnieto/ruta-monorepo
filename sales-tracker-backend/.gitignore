@@ -1,0 +1,27 @@
+# Compiled output
+/dist
+/node_modules
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# Testing
+/coverage
+
+# TypeORM
+/src/migrations/*.js
